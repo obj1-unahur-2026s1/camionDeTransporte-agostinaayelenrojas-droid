@@ -1,9 +1,12 @@
 import cosas.*
 
-describe "group of test for cosas" {
+describe "test de la primera parte" {
 
-  test "first test" {
-    assert.that(true)
+  test "enbalaje pone a residuos radiactivo " {
+    residuosRadioactivo.peso(30)
+    embalajeDeSeguridad.contenido(residuosRadioactivo)
+    assert.equals(30, embalajeDeSeguridad.peso())
+    assert.equals(100, embalajeDeSeguridad.nivelDePeligrosidad())
   }
 
 }

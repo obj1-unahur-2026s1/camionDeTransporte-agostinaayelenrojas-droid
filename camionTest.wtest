@@ -1,9 +1,17 @@
+import cosas.*
 import camion.*
 
 describe "group of test for camion" {
 
-  test "first test" {
-    assert.that(true)
+  test "paquete de ladrillos" {
+    paqueteDeLadrillo.cantidadDeLadrillo(80)
+    assert.equals(160,paqueteDeLadrillo.peso())
+    assert.equals(2, paqueteDeLadrillo.nivelDePeligrosidad())
+  }
+  test "bateria atenea  con misiles"{
+    bateriaAntiarea.ponerMisil()
+    assert.equals(300, bateriaAntiarea.peso())
+    assert.equals(100, bateriaAntiarea.nivelDePeligrosidad())
   }
 
 }
